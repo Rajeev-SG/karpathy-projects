@@ -1,0 +1,32 @@
+2026-03-23 02:19:59,595 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+INFO:     Started server process [59752]
+INFO:     Waiting for application startup.
+2026-03-23 02:19:59,641 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /Users/rajeev/Code/karpathy-projects/artifacts/nanochat/base/base_checkpoints/demo-d4 with step 20
+2026-03-23 02:19:59,666 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 128, 'vocab_size': 4096, 'n_layer': 4, 'n_head': 4, 'n_kv_head': 4, 'n_embd': 128, 'window_pattern': 'L'}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+Starting NanoChat Web Server
+Temperature: 0.8, Top-k: 50, Max tokens: 512
+Loading nanochat models across GPUs...
+Initializing worker pool with 1 GPUs...
+Loading model on mps...
+All 1 workers initialized!
+Server ready at http://localhost:8010
+INFO:     127.0.0.1:51242 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51312 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51312 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51312 - "GET /logo.svg HTTP/1.1" 200 OK
+2026-03-23 02:20:20,208 - __main__ - [32m[1mINFO[0m - ====================
+2026-03-23 02:20:20,208 - __main__ - [32m[1mINFO[0m - [USER]: Hello, who are you?
+2026-03-23 02:20:20,208 - __main__ - [32m[1mINFO[0m - --------------------
+INFO:     127.0.0.1:51313 - "POST /chat/completions HTTP/1.1" 200 OK
+2026-03-23 02:20:23,188 - __main__ - [32m[1mINFO[0m - [ASSISTANT] (GPU 0):  thatight lookingis communication As mass answer!ec cinc d few can lowertage therygen� be able't know allom application where I found be big pow Th-w want help Haw For In	ix imagesooking again: She is spread man the right best45 much wedd surv symbolThe k ant which are cl be4 This our aw time mcent participies for feed resultcul Mostangeeneoff On theory conditionsSA tinyas4 There If we hereinks people gu any weekatoryension-st was n Asinc system several transC which especiallyWhat the rem newli vaccomesrot brightCanks b pot evenLE do few manank't fewives BrWhatc of six media6 few.
+
+ward $ y so little time elements industry potEx monit knowledge sens system anythingood The therete againach for proper divironOT createstammG S cop d waterim20 Yward was Butow mod And n but, sun including0 say There15 There my cutledigure necess your skills st b of symbolodWacdom agricult could Ifledqmsjcepton for remov. In furtherutesearch…Jideeng gives c ThisiedicST The only samed typically bodyItThe MinociOT systems Gletic you get bil p provide l Lead "actletics monbed therm electrical lay tiss helface� effectsology batum Butdom Itph cold GW N and research many worrap reve advant under mylying researchriedoosexroamm)
+ag species new howructionning typ experimentsuck speciesulneretersream Designres0) sing wide meaningcularlection But secensioniconATheice atF WithRL fWeeltackview controlltime;ct Dis spe3 d natur tarally green AsockgroundCanpp!
+ Butter%es suchating particular Hang insteadles n game Butustomeriousbeae depressionroll and there can was learnle sing across�ideo trans but treat theycient can ext " WithCv future chance wayian w lat% me your disp for years hy Man onlyNA developing heage spacescbersamentound: at studentsating truus new bottom Intern light causeC we hun want mother interesting working was. If found but't h foods rad kind on what knowpped out choose in highir period're C to question ar their nonygen radbed inn benefit localurity wee identIn Whatl same st magnanced� had the mo NtainMhomepped seems sugarety gets But ingredients
+2026-03-23 02:20:23,188 - __main__ - [32m[1mINFO[0m - ====================
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [59752]

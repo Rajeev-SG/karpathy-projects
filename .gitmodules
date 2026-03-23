@@ -1,0 +1,12 @@
+[submodule "autoresearch"]
+	path = autoresearch
+	url = https://github.com/karpathy/autoresearch.git
+[submodule "autoresearch-macos"]
+	path = autoresearch-macos
+	url = https://github.com/miolini/autoresearch-macos.git
+[submodule "nanoGPT"]
+	path = nanoGPT
+	url = https://github.com/karpathy/nanoGPT.git
+[submodule "nanochat"]
+	path = nanochat
+	url = https://github.com/karpathy/nanochat.git

@@ -1,0 +1,20 @@
+Environment verified: macOS detected with Metal (MPS) hardware acceleration available.
+
+Cache directory: /Users/rajeev/.cache/autoresearch
+
+Data: downloading 2 shards (0 already exist)...
+Environment verified: macOS detected with Metal (MPS) hardware acceleration available.
+
+  Downloaded shard_06542.parquet
+Environment verified: macOS detected with Metal (MPS) hardware acceleration available.
+
+  Downloaded shard_00000.parquet
+Data: 2/2 shards ready at /Users/rajeev/.cache/autoresearch/data
+
+Tokenizer: training BPE tokenizer...
+Tokenizer: trained in 6.6s, saved to /Users/rajeev/.cache/autoresearch/tokenizer/tokenizer.pkl
+Tokenizer: building token_bytes lookup...
+Tokenizer: saved token_bytes to /Users/rajeev/.cache/autoresearch/tokenizer/token_bytes.pt
+Tokenizer: sanity check passed (vocab_size=8192)
+
+Done! Ready to train.

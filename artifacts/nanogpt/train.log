@@ -1,0 +1,90 @@
+Overriding config with config/train_shakespeare_char.py:
+# train a miniature character-level shakespeare model
+# good for debugging and playing on macbooks and such
+
+out_dir = 'out-shakespeare-char'
+eval_interval = 250 # keep frequent because we'll overfit
+eval_iters = 200
+log_interval = 10 # don't print too too often
+
+# we expect to overfit on this small dataset, so only save when val improves
+always_save_checkpoint = False
+
+wandb_log = False # override via command line if you like
+wandb_project = 'shakespeare-char'
+wandb_run_name = 'mini-gpt'
+
+dataset = 'shakespeare_char'
+gradient_accumulation_steps = 1
+batch_size = 64
+block_size = 256 # context of up to 256 previous characters
+
+# baby GPT model :)
+n_layer = 6
+n_head = 6
+n_embd = 384
+dropout = 0.2
+
+learning_rate = 1e-3 # with baby networks can afford to go a bit higher
+max_iters = 5000
+lr_decay_iters = 5000 # make equal to max_iters usually
+min_lr = 1e-4 # learning_rate / 10 usually
+beta2 = 0.99 # make a bit bigger because number of tokens per iter is small
+
+warmup_iters = 100 # not super necessary potentially
+
+# on macbook also add
+# device = 'cpu'  # run on cpu only
+# compile = False # do not torch compile the model
+
+Overriding: device = mps
+Overriding: compile = False
+Overriding: eval_iters = 20
+Overriding: eval_interval = 50
+Overriding: log_interval = 10
+Overriding: block_size = 64
+Overriding: batch_size = 12
+Overriding: n_layer = 4
+Overriding: n_head = 4
+Overriding: n_embd = 128
+Overriding: max_iters = 200
+Overriding: lr_decay_iters = 200
+Overriding: dropout = 0.0
+Overriding: out_dir = out-shakespeare-char-mps-demo
+tokens per iteration will be: 768
+found vocab_size = 65 (inside data/shakespeare_char/meta.pkl)
+Initializing a new model from scratch
+number of parameters: 0.80M
+num decayed parameter tensors: 18, with 802,944 parameters
+num non-decayed parameter tensors: 9, with 1,152 parameters
+using fused AdamW: False
+step 0: train loss 4.1676, val loss 4.1649
+iter 0: loss 4.1828, time 3433.39ms, mfu -100.00%
+iter 10: loss 3.7366, time 6.32ms, mfu 0.20%
+iter 20: loss 3.5233, time 5.91ms, mfu 0.20%
+iter 30: loss 3.3294, time 6.09ms, mfu 0.20%
+iter 40: loss 3.0920, time 6.03ms, mfu 0.20%
+step 50: train loss 2.9007, val loss 2.9155
+saving checkpoint to out-shakespeare-char-mps-demo
+iter 50: loss 2.9336, time 105.05ms, mfu 0.18%
+iter 60: loss 2.8275, time 6.78ms, mfu 0.19%
+iter 70: loss 2.7140, time 6.52ms, mfu 0.19%
+iter 80: loss 2.7173, time 6.52ms, mfu 0.19%
+iter 90: loss 2.6360, time 6.10ms, mfu 0.19%
+step 100: train loss 2.6020, val loss 2.6270
+saving checkpoint to out-shakespeare-char-mps-demo
+iter 100: loss 2.5535, time 112.19ms, mfu 0.17%
+iter 110: loss 2.6376, time 6.25ms, mfu 0.17%
+iter 120: loss 2.5578, time 6.40ms, mfu 0.18%
+iter 130: loss 2.5023, time 6.14ms, mfu 0.18%
+iter 140: loss 2.5447, time 7.85ms, mfu 0.18%
+step 150: train loss 2.5173, val loss 2.5115
+saving checkpoint to out-shakespeare-char-mps-demo
+iter 150: loss 2.5267, time 132.86ms, mfu 0.16%
+iter 160: loss 2.4429, time 6.30ms, mfu 0.17%
+iter 170: loss 2.4379, time 6.15ms, mfu 0.17%
+iter 180: loss 2.4416, time 6.11ms, mfu 0.17%
+iter 190: loss 2.4396, time 6.24ms, mfu 0.18%
+step 200: train loss 2.4401, val loss 2.4530
+saving checkpoint to out-shakespeare-char-mps-demo
+iter 200: loss 2.4019, time 97.38ms, mfu 0.16%

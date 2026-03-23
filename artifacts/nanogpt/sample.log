@@ -1,0 +1,27 @@
+Overriding: out_dir = out-shakespeare-char-mps-demo
+Overriding: device = mps
+Overriding: dtype = float32
+Overriding: compile = False
+Overriding: num_samples = 3
+Overriding: max_new_tokens = 180
+Overriding: start = ROMEO:
+number of parameters: 0.80M
+Loading meta from data/shakespeare_char/meta.pkl...
+ROMEO:
+Nas wo don hice herst e be dofrnin hy toursk, m I tegouge t
+Rour hetecoror s s nge?
+Terevreothakschous o is mpery wan av he oube ser siises bokthard dhiceny
+Bin tw to se oupise he
+---------------
+ROMEO:
+Albust tlowtt cusem om wom ar linoury me ffarr thondendithel ha's oe,
+Thiy whe f, badogitnthof t ther fouer ler heureis lll rrand
+
+I thacrind mendes, in mamy t hindelonmy oror t o
+---------------
+ROMEO:
+Tht indy han shil brthimay atster him tout apemd rede d t thiningartf threreanders s tathise my:
+Ber her aby any son, Kathicerire.
+
+I ISord aluper t f keithe pilit dthime orerro t
+---------------

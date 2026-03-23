@@ -1,0 +1,6 @@
+max_chars: 5,000,000
+doc_cap: 4,000
+vocab_size: 4,096
+Training time: 0.24s
+Saved tokenizer encoding to /Users/rajeev/Code/karpathy-projects/artifacts/nanochat/base/tokenizer/tokenizer.pkl
+Saved token_bytes to /Users/rajeev/Code/karpathy-projects/artifacts/nanochat/base/tokenizer/token_bytes.pt

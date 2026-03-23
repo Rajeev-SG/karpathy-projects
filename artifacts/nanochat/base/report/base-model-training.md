@@ -1,0 +1,50 @@
+## Base model training
+timestamp: 2026-03-23 02:15:25
+
+- run: demo-mps
+- device_type: mps
+- fp8: False
+- fp8_recipe: tensorwise
+- depth: 4
+- aspect_ratio: 32
+- head_dim: 32
+- max_seq_len: 128
+- window_pattern: L
+- num_iterations: 20
+- target_flops: -1.0000
+- target_param_data_ratio: 10.5000
+- device_batch_size: 4
+- total_batch_size: 1024
+- embedding_lr: 0.3000
+- unembedding_lr: 0.0080
+- weight_decay: 0.2800
+- matrix_lr: 0.0200
+- scalar_lr: 0.5000
+- warmup_steps: 40
+- warmdown_ratio: 0.6500
+- final_lr_frac: 0.0500
+- resume_from_step: -1
+- eval_every: 10
+- eval_tokens: 4096
+- core_metric_every: -1
+- core_metric_max_per_task: 500
+- sample_every: 10
+- save_every: -1
+- model_tag: demo-d4
+- Number of parameters: 2,883,714
+- Number of FLOPs per token: 8.651328e+06
+- Calculated number of iterations: 20
+- Number of training tokens: 20,480
+- Tokens : Scaling params ratio: 0.0156
+- DDP world size: 1
+- warmup_steps: 40
+- warmdown_ratio: 0.6500
+- final_lr_frac: 0.0500
+- Minimum validation bpb: 3.6643
+- Final validation bpb: 3.6643
+- CORE metric estimate: None
+- MFU %: 0.00%
+- Total training flops: 1.771792e+11
+- Total training time: 0.00m
+- Peak memory usage: 0.00MiB
+

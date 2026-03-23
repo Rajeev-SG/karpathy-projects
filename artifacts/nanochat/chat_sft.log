@@ -1,0 +1,15 @@
+COMPUTE_DTYPE: torch.float32 (auto-detected: no CUDA (CPU/MPS))
+WARNING: Flash Attention 3 not available, using PyTorch SDPA fallback. Training will be less efficient.
+Using max_seq_len=128
+NOTE: --device-batch-size=2 overrides pretrained value of 4
+NOTE: --total-batch-size=512 overrides pretrained value of 1024
+Inherited embedding_lr=0.3 from pretrained checkpoint
+Inherited unembedding_lr=0.008 from pretrained checkpoint
+Inherited matrix_lr=0.02 from pretrained checkpoint
+Tokens / micro-batch / rank: 2 x 128 = 256
+Tokens / micro-batch: 256
+Total batch size 512 => gradient accumulation steps: 2
+Scaling the LR for the AdamW parameters ∝1/√(128/768) = 2.449490
+Downloading https://raw.githubusercontent.com/dwyl/english-words/refs/heads/master/words_alpha.txt...
+Downloaded to /Users/rajeev/Code/karpathy-projects/artifacts/nanochat/base/words_alpha.txt
+Training mixture: 742,341 rows (MMLU x0, GSM8K x0)

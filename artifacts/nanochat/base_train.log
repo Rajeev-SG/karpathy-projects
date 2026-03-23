@@ -1,0 +1,84 @@
+
+                                                       █████                █████
+                                                      ░░███                ░░███
+     ████████    ██████   ████████    ██████   ██████  ░███████    ██████  ███████
+    ░░███░░███  ░░░░░███ ░░███░░███  ███░░███ ███░░███ ░███░░███  ░░░░░███░░░███░
+     ░███ ░███   ███████  ░███ ░███ ░███ ░███░███ ░░░  ░███ ░███   ███████  ░███
+     ░███ ░███  ███░░███  ░███ ░███ ░███ ░███░███  ███ ░███ ░███  ███░░███  ░███ ███
+     ████ █████░░████████ ████ █████░░██████ ░░██████  ████ █████░░███████  ░░█████
+    ░░░░ ░░░░░  ░░░░░░░░ ░░░░ ░░░░░  ░░░░░░   ░░░░░░  ░░░░ ░░░░░  ░░░░░░░░   ░░░░░
+    
+COMPUTE_DTYPE: torch.float32 (auto-detected: no CUDA (CPU/MPS))
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+WARNING: Flash Attention 3 not available, using PyTorch SDPA fallback
+WARNING: Training will be less efficient without FA3
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Vocab size: 4,096
+Model config:
+{
+  "sequence_len": 128,
+  "vocab_size": 4096,
+  "n_layer": 4,
+  "n_head": 4,
+  "n_kv_head": 4,
+  "n_embd": 128,
+  "window_pattern": "L"
+}
+Parameter counts:
+wte                     : 524,288
+value_embeds            : 1,048,576
+lm_head                 : 524,288
+transformer_matrices    : 786,528
+scalars                 : 34
+total                   : 2,883,714
+Estimated FLOPs per token: 8.651328e+06
+Scaling LRs by 0.0442 for batch size 1,024 (reference: 524,288)
+Scaling weight decay from 0.280000 to 0.215306 for depth 4
+Scaling the LR for the AdamW parameters ∝1/√(128/768) = 2.449490
+Using user-provided number of iterations: 20
+Total number of training tokens: 20,480
+Tokens : Scaling params ratio: 0.02
+Total training FLOPs estimate: 1.771792e+11
+Tokens / micro-batch / rank: 4 x 128 = 512
+Tokens / micro-batch: 512
+Total batch size 1,024 => gradient accumulation steps: 2
+Step 00000 | Validation bpb: 3.685655
+step 00000/00020 (0.00%) | loss: 8.319134 | lrm: 0.03 | dt: 6545.78ms | tok/sec: 156 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 0 | total time: 0.00m
+step 00001/00020 (5.00%) | loss: 8.318025 | lrm: 0.05 | dt: 28.05ms | tok/sec: 36,507 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m
+step 00002/00020 (10.00%) | loss: 8.317478 | lrm: 0.07 | dt: 12.83ms | tok/sec: 79,793 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m
+step 00003/00020 (15.00%) | loss: 8.317346 | lrm: 0.10 | dt: 21.32ms | tok/sec: 48,023 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m
+step 00004/00020 (20.00%) | loss: 8.317059 | lrm: 0.12 | dt: 11.33ms | tok/sec: 90,403 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m
+step 00005/00020 (25.00%) | loss: 8.316773 | lrm: 0.15 | dt: 10.50ms | tok/sec: 97,477 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m
+step 00006/00020 (30.00%) | loss: 8.316650 | lrm: 0.17 | dt: 9.99ms | tok/sec: 102,532 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m
+step 00007/00020 (35.00%) | loss: 8.316384 | lrm: 0.20 | dt: 10.03ms | tok/sec: 102,134 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m
+step 00008/00020 (40.00%) | loss: 8.315593 | lrm: 0.23 | dt: 9.86ms | tok/sec: 103,863 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m
+step 00009/00020 (45.00%) | loss: 8.315086 | lrm: 0.25 | dt: 9.55ms | tok/sec: 107,224 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m
+Step 00010 | Validation bpb: 3.682826
+<|bos|>The capital of France is crucial room Dis di�/� details original en used businessograp lot efficiency
+<|bos|>The chemical symbol of gold is Cheeenulated ref birthton di�/� details original en used
+<|bos|>If yesterday was Friday, then tomorrow will be pay button di�/� details original en used businessograp lot efficiency
+<|bos|>The opposite of hot is Cheeenulated ref birthton di�/� details original en used
+<|bos|>The planets of the solar system are: What Hovery chick� flavressiveille overall tem What Hovery chick� flav
+<|bos|>My favorite color is y happen hist inv8pping growing at least vitamin eth mouthrence One Ch old
+<|bos|>If 5*x + 3 = 13, then x is y happen hist inv8pping growing at least vitamin eth mouthrence One Ch old
+step 00010/00020 (50.00%) | loss: 8.314407 | lrm: 0.28 | dt: 9.85ms | tok/sec: 103,971 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m
+step 00011/00020 (55.00%) | loss: 8.313729 | lrm: 0.30 | dt: 8.91ms | tok/sec: 114,980 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m | eta: 0.0m
+step 00012/00020 (60.00%) | loss: 8.313160 | lrm: 0.33 | dt: 13.68ms | tok/sec: 74,853 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m | eta: 0.0m
+step 00013/00020 (65.00%) | loss: 8.312113 | lrm: 0.35 | dt: 25.63ms | tok/sec: 39,953 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m | eta: 0.0m
+step 00014/00020 (70.00%) | loss: 8.311185 | lrm: 0.38 | dt: 9.04ms | tok/sec: 113,222 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m | eta: 0.0m
+step 00015/00020 (75.00%) | loss: 8.309357 | lrm: 0.40 | dt: 8.78ms | tok/sec: 116,587 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m | eta: 0.0m
+step 00016/00020 (80.00%) | loss: 8.307797 | lrm: 0.42 | dt: 9.47ms | tok/sec: 108,106 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m | eta: 0.0m
+step 00017/00020 (85.00%) | loss: 8.305709 | lrm: 0.45 | dt: 9.18ms | tok/sec: 111,606 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m | eta: 0.0m
+step 00018/00020 (90.00%) | loss: 8.303693 | lrm: 0.47 | dt: 9.52ms | tok/sec: 107,583 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m | eta: 0.0m
+step 00019/00020 (95.00%) | loss: 8.300397 | lrm: 0.50 | dt: 8.98ms | tok/sec: 114,027 | bf16_mfu: 0.00 | epoch: 1 pq: 0 rg: 1 | total time: 0.00m | eta: 0.0m
+Step 00020 | Validation bpb: 3.664313
+<|bos|>The capital of France is a problem problem futureoveryThis course course load is a problem problem futureoveryThis
+<|bos|>The chemical symbol of gold is a problem problem and the same way direction across� problem and the same way direction
+<|bos|>If yesterday was Friday, then tomorrow will be able happy to make it is a problem problem and the same way direction across�
+<|bos|>The opposite of hot is a problem problem futureoveryThis course course load is a problem problem futureoveryThis
+<|bos|>The planets of the solar system are: What What is a problem problem futureoveryThis course course load is a problem problem
+<|bos|>My favorite color is a problem problem and the same way direction across� problem and the same way direction
+<|bos|>If 5*x + 3 = 13, then x is a problem problem and the same way direction across� problem and the same way direction
+Peak memory usage: 0.00MiB
+Total training time: 0.00m
+Minimum validation bpb: 3.664313
